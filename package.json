@@ -1,0 +1,20 @@
+{
+  "name": "playwright-api-automation-demo",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "test": "playwright test",
+    "mock": "node mock/server.cjs",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.66.0",
+    "@types/node": "22.20.8",
+    "ajv": "8.20.0",
+    "allure-playwright": "3.16.0",
+    "typescript": "5.9.3"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
